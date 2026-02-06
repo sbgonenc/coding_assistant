@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "zotero": {
+      "command": "zotero-mcp",
+      "args": [],
+      "env": {
+        "ZOTERO_LOCAL": "true"
+      }
+    },
+    "prompts.chat": {
+      "url": "https://prompts.chat/api/mcp",
+      "type": "http"
+    },
+    "notebooklm": {
+      "command": "npx",
+      "args": [
+        "notebooklm-mcp@latest"
+      ]
+    }
+  }
+}
